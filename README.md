@@ -104,7 +104,7 @@ Technical details are in `NOTES.md`, and the history is in `CHANGELOG.md`.
 
 | Who | What |
 |---|---|
-| **mark-mon** | Dragon Age II VR framework this mod is built on: XrBridge OpenXR host, vrkit VR menu, HUD code |
+| **mark-mon** | VR framework this mod is built on: XrBridge OpenXR host, vrkit VR menu, HUD code |
 | **Nixxes / Eidos-Montréal** | *Deus Ex: Mankind Divided VR Experience*: the reference for how this engine renders VR |
 | **Otis_Inf (Frans Bouma)** | Injectable Generic Camera System (DXMD): camera structure and matrix convention |
 | **TefMeister** | deus-ex-mankind-divided-vr and flat-to-VR research notes |
