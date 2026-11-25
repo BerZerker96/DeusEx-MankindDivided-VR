@@ -14,6 +14,10 @@ Real stereo 3D · head and position tracking · in-headset settings menu · any 
 
 </div>
 
+
+
+<img width="4000" height="2668" alt="dx2" src="https://github.com/user-attachments/assets/f7aba65f-3116-4dc3-bd7c-367c3cf8a330" />
+
 ---
 
 ## Install
