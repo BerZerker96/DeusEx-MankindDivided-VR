@@ -32,8 +32,6 @@ Real stereo 3D · head and position tracking · in-headset settings menu · any 
 
 2. Start your VR software (Pimax Play, SteamVR, Virtual Desktop, Oculus ...), then start the game. VR starts by itself.
 
-Tested on the GOG version 1.19 (build 801). The mod switches the game to DirectX 11 and its side-by-side 3D mode on its own, and skips the launcher. To uninstall, delete the copied files and `dxmdvr_config.txt`.
-
 ---
 
 ## Controls
