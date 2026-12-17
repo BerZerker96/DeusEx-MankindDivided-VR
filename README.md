@@ -22,13 +22,7 @@ Real stereo 3D · head and position tracking · in-headset settings menu · any 
 
 ## Install
 
-1. Copy everything inside the `mod` folder into the folder that contains `DXMD.exe`.
-
-   | File | Where it goes |
-   |---|---|
-   | `winmm.dll` | next to `DXMD.exe` (loads the mod) |
-   | `DXMDVR.asi` | next to `DXMD.exe` (the mod) |
-   | `DXMDVR\XrBridgeHost.exe` | in the `DXMDVR` subfolder (talks to your headset) |
+1. Copy everything inside the `mod zip` into the folder that contains `DXMD.exe`.
 
 2. Start your VR software (Pimax Play, SteamVR, Virtual Desktop, Oculus ...), then start the game. VR starts by itself.
 
