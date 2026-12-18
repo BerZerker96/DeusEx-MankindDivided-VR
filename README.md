@@ -6,6 +6,8 @@
 
 # Deus Ex: Mankind Divided VR (DXMDVR)
 
+-----tested on latest gog version ----
+
 **VR for Deus Ex: Mankind Divided on PC**
 
 Real stereo 3D · head and position tracking · in-headset settings menu · any OpenXR headset
