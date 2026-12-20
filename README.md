@@ -6,7 +6,7 @@
 
 # Deus Ex: Mankind Divided VR (DXMDVR)
 
------tested on latest gog version ----
+-----Steam / GOG ----
 
 **VR for Deus Ex: Mankind Divided on PC**
 
